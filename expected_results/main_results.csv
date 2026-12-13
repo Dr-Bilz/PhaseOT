@@ -1,0 +1,5 @@
+dataset,pred_len,mse,mae,run_id
+ETTh1,96,0.3618,0.3943,st6_ensemble4
+ETTh1,192,0.4005,0.4193,st6_ensemble4
+ETTh1,336,0.4238,0.4349,st6_ensemble4
+ETTh1,720,0.4354,0.4597,st6_s720_mae_s2021

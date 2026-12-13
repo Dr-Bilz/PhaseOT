@@ -1,0 +1,45 @@
+{
+  "ETTh1": {
+    "96": {
+      "run_id": "st6_ensemble4",
+      "expected_mse": 0.3618,
+      "expected_mae": 0.3943,
+      "members": [
+        "ETTh1_Trained_Paper/PhaseOT_ETTh1_96_st6_s720_mae_s2021.pth",
+        "ETTh1_Trained_Paper/PhaseOT_ETTh1_96_st6_s720_mix_s7.pth",
+        "ETTh1_Trained_Paper/PhaseOT_ETTh1_96_st6_s720_r5_s42.pth",
+        "ETTh1_Trained_Paper/PhaseOT_ETTh1_96_st6_s720_mae2_s99.pth"
+      ]
+    },
+    "192": {
+      "run_id": "st6_ensemble4",
+      "expected_mse": 0.4005,
+      "expected_mae": 0.4193,
+      "members": [
+        "ETTh1_Trained_Paper/PhaseOT_ETTh1_192_st6_s720_mae_s2021.pth",
+        "ETTh1_Trained_Paper/PhaseOT_ETTh1_192_st6_s720_mix_s7.pth",
+        "ETTh1_Trained_Paper/PhaseOT_ETTh1_192_st6_s720_r5_s42.pth",
+        "ETTh1_Trained_Paper/PhaseOT_ETTh1_192_st6_s720_mae2_s99.pth"
+      ]
+    },
+    "336": {
+      "run_id": "st6_ensemble4",
+      "expected_mse": 0.4238,
+      "expected_mae": 0.4349,
+      "members": [
+        "ETTh1_Trained_Paper/PhaseOT_ETTh1_336_st6_s720_mae_s2021.pth",
+        "ETTh1_Trained_Paper/PhaseOT_ETTh1_336_st6_s720_mix_s7.pth",
+        "ETTh1_Trained_Paper/PhaseOT_ETTh1_336_st6_s720_r5_s42.pth",
+        "ETTh1_Trained_Paper/PhaseOT_ETTh1_336_st6_s720_mae2_s99.pth"
+      ]
+    },
+    "720": {
+      "run_id": "st6_s720_mae_s2021",
+      "expected_mse": 0.4354,
+      "expected_mae": 0.4597,
+      "members": [
+        "ETTh1_Trained_Paper/PhaseOT_ETTh1_720_st6_s720_mae_s2021.pth"
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+{"dataset": "ETTh1", "pred_len": 96, "mse": 0.3618415892124176, "mae": 0.3943271040916443, "run_id": "st6_ensemble4", "expected_mse": 0.3618, "expected_mae": 0.3943}
+{"dataset": "ETTh1", "pred_len": 192, "mse": 0.40050026774406433, "mae": 0.41926121711730957, "run_id": "st6_ensemble4", "expected_mse": 0.4005, "expected_mae": 0.4193}
+{"dataset": "ETTh1", "pred_len": 336, "mse": 0.4237990081310272, "mae": 0.4348631799221039, "run_id": "st6_ensemble4", "expected_mse": 0.4238, "expected_mae": 0.4349}
+{"dataset": "ETTh1", "pred_len": 720, "mse": 0.43543317914009094, "mae": 0.4596676528453827, "run_id": "st6_s720_mae_s2021", "expected_mse": 0.4354, "expected_mae": 0.4597}
