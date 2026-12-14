@@ -20,6 +20,14 @@ Multivariate time-series forecasting remains fragile under phase shifts, recurri
 
 PhaseOT assumes a predetermined dominant cycle length and a known calendar index, and resolves phase offsets inside a local window of that index. Candidate trajectories are scored with a joint structural cost, aligned by log-domain entropic optimal transport, and fused with local history through a confidence gate. One configuration is shared across all eight datasets: $K=7$, $\varepsilon=0.15$, $J=8$ Sinkhorn iterations, structural dimension $d_s=32$, and channel rank $r_c=\min(16,C)$. Cycle length is fixed from the sampling frequency before training: $P=24$ (ETTh1, ETTh2, Weather, Solar), $P=96$ (ETTm1, ETTm2), and $P=168$ (Electricity, Traffic).
 
+
+## Architecture
+
+[PhaseOT_Fig2.pdf](https://github.com/user-attachments/files/36307529/PhaseOT_Fig2.pdf)
+
+
+
+
 ## Results
 
 Long-term forecasting with input length 96 and horizons $\{96, 192, 336, 720\}$. **Bold** marks the best result and *italics* the second-best. PhaseOT and DTAF are run under the unified TimeFilter protocol. TimeFilter numbers are from Hu et al. (ICML 2025); the other seven baselines are from Cao et al. (ICLR 2026, Table 7). Averages are the mean over the four horizons.
