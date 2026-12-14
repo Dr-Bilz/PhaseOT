@@ -23,7 +23,8 @@ PhaseOT assumes a predetermined dominant cycle length and a known calendar index
 
 ## Architecture
 
-[PhaseOT_Fig2.pdf](https://github.com/user-attachments/files/36307529/PhaseOT_Fig2.pdf)
+<img width="1802" height="495" alt="pipeline" src="https://github.com/user-attachments/assets/56ceafbd-72ed-4e0c-bb23-0238be5f1367" />
+
 
 
 
